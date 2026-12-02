@@ -2,10 +2,21 @@
 
 ## [Unreleased](https://github.com/defra/waste-exemptions-front-office/tree/HEAD)
 
-[Full Changelog](https://github.com/defra/waste-exemptions-front-office/compare/v4.3.3...HEAD)
+[Full Changelog](https://github.com/defra/waste-exemptions-front-office/compare/v4.3.4...HEAD)
 
 **Merged pull requests:**
 
+- Bump waste\_exemptions\_engine from `6f10619` to `26a3acc` [\#1523](https://github.com/DEFRA/waste-exemptions-front-office/pull/1523) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Bump addressable from 2.9.2 to 2.10.0 [\#1521](https://github.com/DEFRA/waste-exemptions-front-office/pull/1521) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Bump websocket-driver from 0.8.2 to 0.9.1 [\#1520](https://github.com/DEFRA/waste-exemptions-front-office/pull/1520) ([dependabot[bot]](https://github.com/apps/dependabot))
+
+## [v4.3.4](https://github.com/defra/waste-exemptions-front-office/tree/v4.3.4) (2026-11-20)
+
+[Full Changelog](https://github.com/defra/waste-exemptions-front-office/compare/v4.3.3...v4.3.4)
+
+**Merged pull requests:**
+
+- Release/v4.3.4 [\#1516](https://github.com/DEFRA/waste-exemptions-front-office/pull/1516) ([brujeo](https://github.com/brujeo))
 - \[RUBY-4603\] Bump Ruby version to 3.4.13 [\#1514](https://github.com/DEFRA/waste-exemptions-front-office/pull/1514) ([brujeo](https://github.com/brujeo))
 - bump defra-ruby-email [\#1513](https://github.com/DEFRA/waste-exemptions-front-office/pull/1513) ([PaulDoyle-EA](https://github.com/PaulDoyle-EA))
 - Bump waste\_exemptions\_engine from `6943275` to `4b80f64` [\#1512](https://github.com/DEFRA/waste-exemptions-front-office/pull/1512) ([dependabot[bot]](https://github.com/apps/dependabot))
