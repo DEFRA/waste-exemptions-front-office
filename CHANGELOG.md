@@ -2,10 +2,19 @@
 
 ## [Unreleased](https://github.com/defra/waste-exemptions-front-office/tree/HEAD)
 
-[Full Changelog](https://github.com/defra/waste-exemptions-front-office/compare/v4.3.4...HEAD)
+[Full Changelog](https://github.com/defra/waste-exemptions-front-office/compare/v4.3.5...HEAD)
 
 **Merged pull requests:**
 
+- Bump waste\_exemptions\_engine from `26a3acc` to `7a222cc` [\#1528](https://github.com/DEFRA/waste-exemptions-front-office/pull/1528) ([dependabot[bot]](https://github.com/apps/dependabot))
+
+## [v4.3.5](https://github.com/defra/waste-exemptions-front-office/tree/v4.3.5) (2026-12-02)
+
+[Full Changelog](https://github.com/defra/waste-exemptions-front-office/compare/v4.3.4...v4.3.5)
+
+**Merged pull requests:**
+
+- Update CHANGELOG.md for v4.3.5 [\#1524](https://github.com/DEFRA/waste-exemptions-front-office/pull/1524) ([brujeo](https://github.com/brujeo))
 - Bump waste\_exemptions\_engine from `6f10619` to `26a3acc` [\#1523](https://github.com/DEFRA/waste-exemptions-front-office/pull/1523) ([dependabot[bot]](https://github.com/apps/dependabot))
 - Bump addressable from 2.9.2 to 2.10.0 [\#1521](https://github.com/DEFRA/waste-exemptions-front-office/pull/1521) ([dependabot[bot]](https://github.com/apps/dependabot))
 - Bump websocket-driver from 0.8.2 to 0.9.1 [\#1520](https://github.com/DEFRA/waste-exemptions-front-office/pull/1520) ([dependabot[bot]](https://github.com/apps/dependabot))
