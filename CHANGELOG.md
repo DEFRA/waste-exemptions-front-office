@@ -1,11 +1,12 @@
 # Changelog
 
-## [Unreleased](https://github.com/defra/waste-exemptions-front-office/tree/HEAD)
+## [v4.3.6](https://github.com/defra/waste-exemptions-front-office/tree/v4.3.6) (2026-12-08)
 
-[Full Changelog](https://github.com/defra/waste-exemptions-front-office/compare/v4.3.5...HEAD)
+[Full Changelog](https://github.com/defra/waste-exemptions-front-office/compare/v4.3.5...v4.3.6)
 
 **Merged pull requests:**
 
+- Release v4.3.6 [\#1529](https://github.com/DEFRA/waste-exemptions-front-office/pull/1529) ([jjromeo](https://github.com/jjromeo))
 - Bump waste\_exemptions\_engine from `26a3acc` to `7a222cc` [\#1528](https://github.com/DEFRA/waste-exemptions-front-office/pull/1528) ([dependabot[bot]](https://github.com/apps/dependabot))
 
 ## [v4.3.5](https://github.com/defra/waste-exemptions-front-office/tree/v4.3.5) (2026-12-02)
