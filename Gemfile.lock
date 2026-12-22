@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/DEFRA/waste-exemptions-engine
-  revision: 8d67b50a1760d837598ea55ad1f0e3ae562069e0
+  revision: ecba2698c9bad7bceb3ed34057fc5f59a3d6c503
   branch: main
   specs:
     waste_exemptions_engine (0.1.0)
@@ -183,7 +183,7 @@ GEM
       fiber-annotation
       fiber-local (~> 1.1)
       json
-    crass (1.0.9)
+    crass (1.0.10)
     dartsass-sprockets (3.2.1)
       railties (>= 4.0.0)
       sassc-embedded (~> 1.80.1)
